@@ -1,0 +1,3 @@
+Hello, world! This is a multithreaded C++ program.
+Operating systems: processes, threads, and synchronization.
+Producer reads lines; three consumers count words, characters, and punctuation!
